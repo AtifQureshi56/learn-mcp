@@ -70,6 +70,6 @@ A `McpServer` that lives at module level is shared by every request a Worker iso
 
 ## Reflection
 
-- What I learned: TODO
-- What was hard and how I got past it: TODO
-- What I will learn next on my own: TODO
+- What I learned: By using an MCP server, we can use any application with the help of AI and get better results.
+- What was hard and how I got past it: I was confused about the link which Cloudflare gave me and how to add it in my Claude. I asked Claude how to do it, then got my answer and did it.
+- What I will learn next on my own: I want to connect my business applications for my personal use, and then I will set it up at the enterprise level.
